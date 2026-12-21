@@ -1,8 +1,8 @@
 {
-  "citations": 7279,
+  "citations": 7317,
   "h_index": 42,
   "i10_index": 64,
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "by_year": [
     {
       "year": 2019,
@@ -10,11 +10,11 @@
     },
     {
       "year": 2020,
-      "citations": 249
+      "citations": 248
     },
     {
       "year": 2021,
-      "citations": 662
+      "citations": 666
     },
     {
       "year": 2022,
@@ -26,15 +26,15 @@
     },
     {
       "year": 2024,
-      "citations": 1317
+      "citations": 1322
     },
     {
       "year": 2025,
-      "citations": 1289
+      "citations": 1279
     },
     {
       "year": 2026,
-      "citations": 1073
+      "citations": 1109
     }
   ]
 }
